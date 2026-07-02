@@ -1,4 +1,5 @@
 #include <stdio.h>
+<<<<<<< HEAD
 #include <fcntl.h> 
 #include <io.h>
 
@@ -19,3 +20,11 @@ int main() {
 
     return 0;
 }
+=======
+
+int main() {
+    // แสดงข้อความออกทางหน้าจอ
+    printf("Hello, World!\n");
+    return 0;
+}
+>>>>>>> 442320e7b47f27102d0239a9ad133c868a08a167

@@ -3,7 +3,11 @@
         {
             "type": "cppbuild",
             "label": "C/C++: gcc.exe build active file",
+<<<<<<< HEAD
             "command": "C:\\mingw64\\bin\\gcc.exe",
+=======
+            "command": "C:\\TDM-GCC-64\\bin\\gcc.exe",
+>>>>>>> 442320e7b47f27102d0239a9ad133c868a08a167
             "args": [
                 "-fdiagnostics-color=always",
                 "-g",
@@ -12,7 +16,11 @@
                 "${fileDirname}\\${fileBasenameNoExtension}.exe"
             ],
             "options": {
+<<<<<<< HEAD
                 "cwd": "C:\\mingw64\\bin"
+=======
+                "cwd": "${fileDirname}"
+>>>>>>> 442320e7b47f27102d0239a9ad133c868a08a167
             },
             "problemMatcher": [
                 "$gcc"
