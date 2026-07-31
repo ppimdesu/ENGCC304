@@ -5,8 +5,8 @@ int main() {
 
     scanf("%d", &num1);
 
-    for(i = 1; i <= num1; i++) {
-        sum = sum + i;
-    }
+        for(i = 1; i <= num1; i++) {
+            sum = sum + i;
+        }
     printf("Sum = %d\n", sum);
 }
