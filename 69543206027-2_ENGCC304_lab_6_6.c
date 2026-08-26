@@ -8,13 +8,18 @@ int main() {
 
         if (choice == 1) {
             printf("Hello\n");
-        } else if (choice == 2) {
+        } 
+        else if (choice == 2) {
             printf("Bye\n");
-        } else if (choice == 3) {
+        } 
+        else if (choice == 0) {
             printf("Exit\n");
             break;
-        } else {
+        } 
+        else {
             printf("Invalid\n");
         }
     }
+
+    return 0;
 }
